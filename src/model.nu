@@ -249,7 +249,7 @@ const NU_BUILTIN_COMMANDS = [
   ignore input insert inspect interleave intersect into is-admin is-empty is-not-empty is-redirected
   is-terminal items job join keybindings kill last length let-env lines load-env ls math matrix merge
   metadata mkdir mktemp move mv nu-check nu-highlight open panic par-each parse path peek
-  permutations port prepend print ps random record reduce reject rename reverse rm roll rotate
+  permutations port prepend print ps query random record reduce reject rename reverse rm roll rotate
   run-external run-internal save schema scope select semver seq shuffle skip sleep slice sort sort-by
   split start stor str sys table take tee term timeit to touch transpose tui tutor ulimit umask uname
   union uniq uniq-by unlet update upsert url values version view watch which whoami window with-env
