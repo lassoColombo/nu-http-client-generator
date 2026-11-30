@@ -19,7 +19,7 @@ jobs:
       - name: Install nutest
         run: |
           git clone https://github.com/vyadh/nutest.git nutest
-          git -C nutest checkout d56fdc632b96754153a014c021d65a6633fc5610
+          git -C nutest checkout c46af12bc6e3819b95d69f54f35526ca3e5810d6  # v1.2.0
 
       # Every suite but the live one: deterministic, no network. The regression
       # gate. Run first so codegen breakages fail fast before the slower live
